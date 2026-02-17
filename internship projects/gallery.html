@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SmartGallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <h2>SmartGallery</h2>
+        <ul>
+            <li>Home</li>
+            <li>Gallery</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Image Gallery Section -->
+        <section class="gallery-section">
+            <h3>Image Gallery</h3>
+
+            <div class="add-image">
+                <input type="text" id="imgUrl" placeholder="Enter Image URL">
+                <button onclick="addImage()">Add Image</button>
+            </div>
+
+            <div class="gallery" id="gallery"></div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="form-section">
+            <h3>Contact Us</h3>
+
+            <form onsubmit="return validateForm()">
+                <input type="text" id="name" placeholder="Your Name">
+                <input type="email" id="email" placeholder="Your Email">
+                <textarea id="message" placeholder="Your Message"></textarea>
+                <button type="submit">Submit</button>
+                <p id="error"></p>
+            </form>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
